@@ -1,0 +1,31 @@
+Tabla Periódica interactiva con átomos en 3D
+Copyright (c) 2026 Alberto Hernández Ángel
+
+Esta obra está bajo la licencia Creative Commons
+Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).
+
+Resumen:   https://creativecommons.org/licenses/by-sa/4.0/deed.es
+Texto legal completo: https://creativecommons.org/licenses/by-sa/4.0/legalcode.es
+
+Usted es libre de:
+  - Compartir: copiar y redistribuir el material en cualquier medio o formato.
+  - Adaptar: remezclar, transformar y construir a partir del material,
+    para cualquier propósito, incluso comercial.
+
+Bajo los siguientes términos:
+  - Atribución: debe dar crédito de manera adecuada, brindar un enlace a la
+    licencia e indicar si se han realizado cambios.
+  - CompartirIgual: si remezcla, transforma o crea a partir del material,
+    debe distribuir su contribución bajo la misma licencia que el original.
+  - No hay restricciones adicionales: no puede aplicar términos legales ni
+    medidas tecnológicas que restrinjan legalmente a otros a hacer cualquier
+    uso permitido por la licencia.
+
+Datos de terceros:
+  Los datos de los elementos derivan de Periodic-Table-JSON
+  (https://github.com/Bowserinator/Periodic-Table-JSON), de Bowserinator,
+  publicado bajo CC BY-SA 3.0.
+
+Exclusiones:
+  El nombre, la marca y el logo de "Consigue tu lugar"
+  (src/assets/consigue-tu-lugar.svg) no se licencian bajo esta licencia.
