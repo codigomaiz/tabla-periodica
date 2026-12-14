@@ -47,8 +47,8 @@ Sitio en línea: <https://practicalatablaperiodica.web.app>
 ### 2. Clonar e instalar
 
 ```bash
-git clone <url-de-este-repositorio> tablaperiodica
-cd tablaperiodica
+git clone https://github.com/codigomaiz/tabla-periodica.git
+cd tabla-periodica
 npm install
 ```
 
